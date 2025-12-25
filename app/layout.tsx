@@ -1,5 +1,6 @@
 import "./globals.css";
 import { Bebas_Neue, Inter } from "next/font/google";
+import type { ReactNode } from "react";
 
 const bebas = Bebas_Neue({
   weight: "400",
@@ -17,7 +18,7 @@ export const metadata = {
   description: "Official website of artist Ozey",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body className={`${bebas.variable} ${inter.variable} bg-black text-white`}>
